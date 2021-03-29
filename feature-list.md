@@ -3,7 +3,7 @@
 ## 1. Hosting on Heroku
 * Hosted on a live link
 
-## 2. New account creation, login, and guest/demo login
+## 2. User Authorization
 * Users can sign up, sign in, log out
 * Users can use a demo login to access features without creating an account
 * Profile picture
